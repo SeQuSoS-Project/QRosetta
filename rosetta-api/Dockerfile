@@ -1,4 +1,4 @@
-FROM python:3.12-slim@sha256:12316debbfb86890f6b2d825820612741ba527ad5a44e3902759141d572bfe8f
+FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 
 # apt reads the Debian archive as of DEBIAN_SNAPSHOT (default from release/debian-snapshot.conf).
 ARG DEBIAN_SNAPSHOT=20261020T213255Z
